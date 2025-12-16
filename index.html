@@ -1,0 +1,17 @@
+<div id="overlay" style="position:fixed;top:0;left:0;width:100%;height:100%;background:black;display:flex;justify-content:center;align-items:center;cursor:pointer;color:white;font-size:2em;">
+  Tap to play
+</div>
+<video id="video" loop playsinline style="display:none;">
+  <source src="2026.mp4" type="video/mp4">
+</video>
+
+<script>
+const overlay = document.getElementById('overlay');
+const video = document.getElementById('video');
+
+overlay.addEventListener('click', () => {
+  overlay.style.display = 'none';
+  video.style.display = 'block';
+  video.play();
+});
+</script>
